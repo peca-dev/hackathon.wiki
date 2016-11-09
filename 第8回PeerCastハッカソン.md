@@ -32,5 +32,5 @@
 * 発表会参加は任意ですので、開発だけ配信してあとはリスナーに回ってもOKです
 
 #### 企画・運営
-[しっかりシュール](https://twitter.com/shule517/)
-[ぷろぐれch](https://twitter.com/progremaster/)
+* [しっかりシュール](https://twitter.com/shule517/)
+* [ぷろぐれch](https://twitter.com/progremaster/)
