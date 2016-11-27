@@ -48,5 +48,5 @@
 | 19:00 - | … | … |
 
 #### 企画・運営
-* [しっかりシュール](https://twitter.com/shule517/)
+* [しっかりシュールｃｈ](https://twitter.com/shule517/)
 * [ぷろぐれch](https://twitter.com/progremaster/)
