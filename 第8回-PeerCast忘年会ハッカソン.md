@@ -55,6 +55,10 @@ https://www.youtube.com/watch?v=Ix3FPUvq3gU
 | 18:45 - 18:55 | 発表者4人目 | タイトル |
 | 19:00 - | … | … |
 
+#### Slack
+連絡・相談などはこちらで！  
+* Slack参加用リンク　https://pecahq-slackin.herokuapp.com/
+
 #### 企画・運営
 * [しっかりシュールｃｈ](https://twitter.com/shule517/)
 * [ぷろぐれch](https://twitter.com/progremaster/)
